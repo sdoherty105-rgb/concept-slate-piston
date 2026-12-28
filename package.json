@@ -2,7 +2,7 @@
   "name": "concept-slate-piston",
   "version": "1.0.0",
   "private": true,
-  "description": "An OFF/SHIFT concept \u2014 fictional demonstration. Slate Piston, an independent automotive workshop.",
+  "description": "An OFF/SHIFT concept — fictional demonstration. Slate Piston, an independent automotive workshop.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -18,8 +18,8 @@
     "qa": "npm run lint && npm run typecheck && npm test && npm run build"
   },
   "dependencies": {
-    "@opennextjs/cloudflare": "^1.20.13",
-    "next": "^16.4.6",
+    "@opennextjs/cloudflare": "^1.21.2",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
@@ -30,9 +30,9 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "eslint": "^9.39.5",
-    "eslint-config-next": "^16.4.6",
+    "eslint-config-next": "^16.5.3",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.5",
-    "wrangler": "^4.152.0"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
   }
 }
